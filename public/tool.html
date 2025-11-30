@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ultimate AI Writing Studio - Tool</title>
+  <link rel="stylesheet" href="tool.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo" onclick="location.href='landing.html'">Ultimate • AI</div>
+  </header>
+
+  <!-- MAIN TOOL AREA -->
+  <section class="tool-container">
+
+    <h1 class="title">AI Writing Studio</h1>
+    <p class="subtitle">따뜻하고 자연스러운 글을 편하게 만들어보세요.</p>
+
+    <div class="glass-panel">
+
+      <!-- INPUT -->
+      <textarea id="input" class="input-box" placeholder="여기에 글을 입력하세요."></textarea>
+
+      <!-- OPTIONS -->
+      <div class="options-row">
+        <select id="length" class="select-box">
+          <option value="short">짧게 요약</option>
+          <option value="normal" selected>보통</option>
+          <option value="long">길게</option>
+        </select>
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="button-row">
+        <button class="ai-btn primary" onclick="generate('summary')">
+          <i class="ri-magic-line"></i> 요약하기
+        </button>
+
+        <button class="ai-btn" onclick="generate('email')">
+          <i class="ri-mail-send-line"></i> 이메일 생성
+        </button>
+
+        <button class="ai-btn" onclick="generate('reply')">
+          <i class="ri-chat-1-line"></i> 답장 작성
+        </button>
+
+        <button class="ai-btn" onclick="generate('report')">
+          <i class="ri-draft-line"></i> 보고서
+        </button>
+      </div>
+
+      <div class="button-row sub-buttons">
+        <button class="ai-btn copy" onclick="copyOutput()">
+          <i class="ri-file-copy-line"></i> 복사
+        </button>
+
+        <button class="ai-btn reset" onclick="resetFields()">
+          <i class="ri-refresh-line"></i> 초기화
+        </button>
+      </div>
+
+      <!-- OUTPUT -->
+      <div id="output" class="output-box">
+        결과가 여기에 표시됩니다.
+      </div>
+
+    </div>
+
+  </section>
+
+  <script src="tool.js"></script>
+</body>
+</html>
